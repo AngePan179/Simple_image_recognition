@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+.env
+
+# Кэш эмбеддингов 
+*.pkl
+
+# Папка с фото 
+static/uploads/
+uploads/
+
+# Логи и временные файлы
+*.log
+*.tmp
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
